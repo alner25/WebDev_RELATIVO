@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login Page</title>
+  <link rel="stylesheet" href="Log-in.css" />
+</head>
+<body>
+
+  <!-- Welcome Section -->
+  <div id="welcome-section">
+    <h1>Welcome to ZamboSur Portal</h1>
+    <p>Your gateway to the province of Zamboanga Del Sur</p>
+    <button onclick="startLogin()">Continue to Login</button>
+  </div>
+
+  <!-- Hamburger Menu -->
+  <div class="hamburger-menu" onclick="toggleMenu()">&#9776;</div>
+
+  <!-- Sidebar Menu -->
+  <div class="sidebar" id="sidebar">
+    <h1>Menu</h1>
+    <a href="index.html" class="active">Home</a>
+    <a href="Places.html">Places</a>
+    <a href="Delecacies.html">Delicacies</a>
+    <a href="Log-in.html">Log in</a>
+    <a href="Log-out.html">Log out</a>
+  </div>
+
+  <!-- Login Box -->
+  <div class="login-box" id="login-box" style="display: none;">
+    <img src="z.jpg" class="logo" alt="Logo" />
+    <h2>Portal</h2>
+    <p>Province of Zamboanga Del Sur</p>
+
+    <form onsubmit="return login()">
+      <input type="text" id="username" placeholder="Username" required />
+      <input type="password" id="password" placeholder="Password" required />
+
+      <div class="message" id="message"></div>
+
+      <button type="submit" class="login-btn">LOG IN</button>
+      <button type="button" class="create-btn">CREATE ACCOUNT</button>
+    </form>
+
+    <footer>
+      <small>&copy; Portal<br>Powered by Alner</small>
+    </footer>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    function startLogin() {
+      document.getElementById('welcome-section').style.display = 'none';
+      document.getElementById('login-box').style.display = 'block';
+    }
+
+    function login() {
+      const user = document.getElementById("username").value;
+      const pass = document.getElementById("password").value;
+      const msg = document.getElementById("message");
+
+      const demoUser = "Alner";
+      const demoPass = "000";
+
+      if (user === demoUser && pass === demoPass) {
+        msg.style.color = "green";
+        msg.textContent = "Login successful!";
+        setTimeout(() => {
+          window.location.href = "index.html"; // ✅ Redirects to index.html
+        }, 1000);
+      } else {
+        msg.style.color = "red";
+        msg.textContent = "Invalid username or password.";
+      }
+
+      return false; // Prevent form submission
+    }
+
+    function toggleMenu() {
+      const sidebar = document.getElementById("sidebar");
+      sidebar.classList.toggle("open");
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,198 @@
+/* Reset some basic elements */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: powderblue;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+/* Welcome Section */
+#welcome-section {
+  text-align: center;
+  background: khaki;
+  color: cadetblue;
+  padding: 50px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+}
+
+#welcome-section h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+#welcome-section p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+}
+
+#welcome-section button {
+  background-color: saddlebrown;
+  color: white;
+  font-size: 1.1em;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#welcome-section button:hover {
+  background-color: #2980b9;
+}
+
+/* Login Section */
+.login-box {
+  background: khaki;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  padding: 40px;
+  max-width: 400px;
+  width: 100%;
+  display: none;
+  text-align: center;
+}
+
+.login-box .logo {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+.login-box h2 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.login-box p {
+  font-size: 1.1em;
+  margin-bottom: 30px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.login-box input:focus {
+  border-color: #3498db;
+}
+
+.login-box .message {
+  margin: 10px 0;
+  font-size: 0.9em;
+}
+
+.login-box .message.green {
+  color: green;
+}
+
+.login-box .message.red {
+  color: red;
+}
+
+.login-box button {
+  background-color: #3498db;
+  color: white;
+  font-size: 1.1em;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.login-box button:hover {
+  background-color: #2980b9;
+}
+
+.login-box .create-btn {
+  background-color: #2ecc71;
+  margin-top: 15px;
+}
+
+.login-box .create-btn:hover {
+  background-color: #27ae60;
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 0.9em;
+  color: #777;
+}
+
+/* Sidebar Menu */
+.sidebar {
+  background-color: #34495e;
+  color: white;
+  width: 250px;
+  position: absolute;
+  top: 0;
+  left: -250px;
+  height: 100%;
+  padding-top: 60px;
+  transition: left 0.3s ease;
+}
+
+.sidebar.open {
+  left: 0;
+}
+
+.sidebar h1 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  padding-left: 20px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 15px;
+  color: white;
+  text-decoration: none;
+  font-size: 1.1em;
+  margin: 5px 0;
+  padding-left: 20px;
+}
+
+.sidebar a:hover {
+  background-color: #3498db;
+}
+
+.hamburger-menu {
+  font-size: 2.5em;
+  color: #3498db;
+  cursor: pointer;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  .hamburger-menu {
+    display: block;
+  }
+
+  .sidebar {
+    position: fixed;
+  }
+}

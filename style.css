@@ -1,0 +1,128 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f5f8ff;
+  color: #333;
+}
+
+/* Navbar Styles */
+.navbar-boxes {
+  display: flex;
+  justify-content: center;
+  background-color: #004085;
+  padding: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav-box {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.nav-box:hover {
+  background-color: #0056b3;
+}
+
+/* Highlight current page */
+.nav-box.active {
+  background-color: #66b2ff;
+  font-weight: bold;
+}
+
+/* Section styles */
+section {
+  padding: 2rem 10%;
+}
+
+.Maps h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #004085;
+  text-align: center;
+}
+
+.Maps img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.Description p {
+  font-size: 1.1rem;
+  text-align: justify;
+  background-color: #e9f2ff;
+  padding: 1.5rem;
+  border-left: 5px solid #004085;
+  border-radius: 5px;
+}
+
+/* Municipality list */
+.Municipalities h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #004085;
+}
+
+.mun {
+  list-style: none;
+  columns: 2;
+  gap: 2rem;
+}
+
+.mun li {
+  margin: 0.5rem 0;
+}
+
+.mun a {
+  text-decoration: none;
+  color: #004085;
+  transition: color 0.2s;
+}
+
+.mun a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Footer */
+.FooterOne {
+  background-color: #004085;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .mun {
+    columns: 1;
+  }
+
+  .navbar-boxes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-box {
+    margin: 0.5rem 0;
+  }
+
+  section {
+    padding: 1.5rem 5%;
+  }
+}
